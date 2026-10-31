@@ -87,4 +87,8 @@ p {
         margin: 0 1px;
         border-radius: 3px;
     }
+
+    > a:hover {
+        text-decoration: none;
+    }
 }
