@@ -1,7 +1,7 @@
 ---
 title: "使用 Nginx 反代 qBittorrent 的 WebUI"
 summary: "用 Nginx 反代 qBittorrent 的 WebUI ，配上 TLS 和 HTTP Basic Authrntication"
-date: "2026-10-30"
+date: "2026-10-31"
 ---
 
 有时候我会在我的香橙派上用 aria2 下载东西，它对 HTTP(S) 的支持还算不错，但是它似乎对 magnet 不太友好。
